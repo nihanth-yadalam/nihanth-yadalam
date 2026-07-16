@@ -2,51 +2,27 @@
 
 > "Shraddhavan Labhate Jnanam" — The dedicated one attains knowledge.
 
-I'm a Computer Science undergraduate at Amrita Vishwa Vidyapeetham who enjoys building practical software solutions and solving real-world problems. My interests span software engineering, Generative AI, and cloud technologies, with a strong foundation in Data Structures & Algorithms. :contentReference[oaicite:0]{index=0} :contentReference[oaicite:1]{index=1}
+I'm a Computer Science undergraduate at Amrita Vishwa Vidyapeetham with a strong foundation in Data Structures & Algorithms and a passion for building practical software solutions. I enjoy tackling challenging problems, collaborating with others, and continuously learning new technologies. Beyond programming, I'm naturally curious and enjoy exploring fascinating concepts in science and technology.
 
 ## Currently
 
 - Exploring Cloud Computing
-- Learning Generative AI and LLM application development
+- Learning Generative AI & LLM Applications
 - Building end-to-end software projects
 
-## Tech Stack
+## Skills
 
-**Languages**
+**Languages**  
+Python · Java · C · JavaScript · SQL
 
-- Python
-- Java
-- C
-- JavaScript
-- SQL
+**Frameworks & Technologies**  
+React.js · FastAPI · PyTorch · Hugging Face Transformers · Pandas · NumPy · REST APIs
 
-**Frameworks & Technologies**
-
-- React.js
-- FastAPI
-- REST APIs
-- Pandas
-- NumPy
-- PyTorch
-- Hugging Face Transformers
-
-**Tools**
-
-- Git
-- GitHub
-- VS Code
-- Tableau
-
-## Featured Projects
-
-- Document Intelligence System
-- Prompt Architect
-- Multipurpose Bicycle Toolkit
+**Tools**  
+Git · GitHub · VS Code · Tableau
 
 ## Connect
 
-Portfolio: https://your-portfolio-link
+Portfolio • https://nihanth-yadalam.vercel.app/
 
-LinkedIn: https://linkedin.com/in/your-profile
-
-Email: nihanthyadalam06@gmail.com
+LinkedIn • https://www.linkedin.com/in/nihanth-yadalam-17505929b/
